@@ -1,0 +1,16 @@
+# Python
+**/__pycache__/
+**/*.pyc
+.env
+
+# Backend venv
+GastosAppBackend/venv/
+
+# Node/React Native
+GastosApp/node_modules/
+GastosApp/.expo/
+GastosApp/.expo-shared/
+
+# OS
+.DS_Store
+Thumbs.db
