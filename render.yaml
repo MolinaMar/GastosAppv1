@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: gastosapp-backend
+    runtime: python
+    rootDirectory: GastosAppBackend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn -b 0.0.0.0:$PORT app:app
+    envVars:
+      - key: JWT_EXPIRE_MINUTES
+        value: "60"
+      - key: MONGO_URI
+        value: ""
+      - key: MONGO_DB
+        value: "gastosdb"
+      - key: JWT_SECRET
+        value: ""
+      - key: CORS_ORIGINS
+        value: "*"
